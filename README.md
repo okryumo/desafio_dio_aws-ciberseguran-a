@@ -1,4 +1,4 @@
-# Laboratorio de Forca Bruta com Kali Linux e Medusa
+# Laboratório de força bruta com Kali Linux e Medusa
 
 Este projeto documenta um laboratorio autorizado para estudar ataques de forca bruta em FTP, DVWA e SMB. Os testes devem ser executados somente em maquinas virtuais controladas pelo autor.
 
